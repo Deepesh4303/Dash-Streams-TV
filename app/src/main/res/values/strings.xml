@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dash Streamer</string>
+    <string name="app_subtitle">HLS (.m3u8) &amp; MPEG-DASH (.mpd) Player for Android TV</string>
+    <string name="url_hint">Paste or enter .m3u8, .mpd, or .mp4 stream URL…</string>
+    <string name="action_play">Play Stream</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_back">Back</string>
+    <string name="section_demo">Quick Test Streams (Public Demo)</string>
+    <string name="section_recent">Recent Streams</string>
+    <string name="demo_hls_title">Demo HLS (.m3u8)</string>
+    <string name="demo_hls_sub">Big Buck Bunny (Mux public test)</string>
+    <string name="demo_dash_title">Demo DASH (.mpd)</string>
+    <string name="demo_dash_sub">DASH-IF public test stream</string>
+    <string name="no_recent">No recent streams yet. Play a URL to save it here.</string>
+    <string name="lan_push_label">Send URL from phone/PC on same Wi-Fi:</string>
+    <string name="lan_push_unavailable">LAN receiver unavailable (connect TV to Wi-Fi/Ethernet)</string>
+    <string name="error_empty_url">Please enter a valid http:// or https:// stream URL.</string>
+    <string name="error_invalid_url">URL must start with http:// or https://</string>
+    <string name="clipboard_empty">Clipboard is empty.</string>
+    <string name="playback_error_title">Unable to play stream</string>
+    <string name="remote_hint">Remote: OK play/pause · Left/Right seek 10s · Up/Down controls · Back exit</string>
+</resources>
